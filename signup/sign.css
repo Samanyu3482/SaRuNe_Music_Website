@@ -1,0 +1,188 @@
+body {
+    background: url(./back.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    font-size: 125px;
+    margin-top: 2%;
+    color: aliceblue;
+}
+
+.h2 {
+    font-size: 32px;
+    margin-top: -5%;
+    color: aliceblue;
+}
+
+.body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+}
+
+.login-container {
+    background-color: rgba(240, 238, 238, 0.5);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: rgb(249, 250, 250) 0px 20px 30px -10px;
+    width: 90%;
+    max-width: 400px;
+    animation: flipIn 5s ease-out forwards;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 98%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    margin-top: 20px;
+    margin-bottom: -10px;
+}
+
+button {
+    width: 50%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: -4px;
+    background-color: #45a049;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+button:hover {
+    background: radial-gradient(circle at center, #99191f, #141435);
+}
+
+.message {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 75px;
+    }
+    
+    .h2 {
+        font-size: 24px;
+    }
+    
+    .login-container {
+        width: 80%;
+        padding: 15px;
+    }
+
+    button {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 50px;
+    }
+    
+    .h2 {
+        font-size: 20px;
+    }
+    
+    button {
+        width: 90%;
+    }
+}
+@keyframes signup {
+    0%{
+        opacity: 0;
+        transform: translateX(-50%);
+    }
+    25%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 0.4;
+        
+    }
+    75%{
+        opacity: 0.7;
+    }
+
+
+    100%{
+        opacity: 1;
+        transform: translateX(0%);
+    }
+}
+.line1{
+    animation: signup 2s ease-in forwards;
+}
+.main-contain{
+    width: 100%;
+    height: 30%;
+}
+@keyframes signup1 {
+    0%{
+        opacity: 0;
+        transform: translateX(50%);
+    }
+    25%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 0.4;
+        
+    }
+    75%{
+        opacity: 0.7;
+    }
+
+
+    100%{
+        opacity: 1;
+        transform: translateX(0%);
+    }
+}
+.line2{
+    animation: signup1 2s ease-in forwards;
+}
+@keyframes flipIn {
+    0% {
+        opacity: 0;
+        transform: rotateY(90deg); /* Start from rotated position */
+    }
+    50% {
+        opacity: 0.5;
+        transform: rotateY(-10deg); /* Add a slight rotation towards its final position */
+    }
+    100% {
+        opacity: 1;
+        transform: rotateY(0deg); /* Final position */
+    }
+}

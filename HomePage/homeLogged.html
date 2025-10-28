@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaRune Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="home.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="navbar container-fluid" id="navid">
+        <div class="nav_logo"><a href="/IndexPage/index.html"><i class="fa-solid fa-music"
+                    style=" font-size: 20px; color: white;"></i></a></div>
+        <div class="nav_search">
+
+            <div class="lib"><a href="/LibraryPage/lib.html"><i class="fa-solid fa-book-open"
+                        style="color: white; font-size: 20px;"></i></a></div>
+            <div class="nav_home"><a href="#"><i class="fa-solid fa-house"
+                        style=" font-size: 20px; color:white;"></i></a></div>
+            <p style="color: aliceblue;   font-weight:bold" id="sarune1"> SaRu<i><b>n</b></i>e
+            </p>
+            <input type="search" placeholder="       Search Punjabi, Hindi, English songs & podcasts..."
+                id="nav_search_box">
+            <button id="search_icon"><a href="/SearchPage/search.html"><i class="fa-solid fa-magnifying-glass"
+                        style="font-size: 18px;color:white; "></i></a></button>
+        </div>
+        <div class="last_box">
+            <div class="nav_button_signup_login">
+                <button class="dark"><a href="dark.html" class="a3" target=""
+                        style="color: white; text-decoration: none;">Dark</a></button>
+                <button class="nav_signup"><a href="#" class="a1" target="_blank"
+                        style="color:black; text-decoration: none;">Hi Pavan</button>
+                <button class="nav_login"><a href="/IndexPage/index.html" class="a2" target="_blank"
+                        style="color: black; text-decoration: none;">Log Out</button>
+
+            </div>
+            <div class="sett"><a href="/SettingsPage/sett.html"><i class="fa fa-cog"
+                        style=" font-size: 20px; color: white; margin-left: -100%"></i></a></div>
+            <div class="profile" a href="#"><i class="fa fa-user" style="font-size: 20px; color: white;"></i></a></div>
+        </div>
+
+    </div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+
+
+    <div class="cover">
+        <div id="div">
+            <video src="videoplayback.mp4" autoplay loop muted id="videob"></video>
+            <p style="color: aliceblue;   font-weight:bold" id="sarune"> SaRu<i>n</i>e
+            </p>
+            <img src="wavy.jpg" alt="" id="img_song">
+            <div class="empty"></div>
+            <p class="khu"> Wavy (Official), Trending</p>
+            <p class="khu1"> Karan Aujla, it's new </p>
+            <div class="empty"></div>
+             <div class="empty"></div>
+            
+            <h4 style="color: white;">Play Time : <span>0</span></h4>
+            <div class="controls">
+                <audio src="WhatsApp Audio 2024-11-24 at 12.59.44 AM.mpeg" id="song"></audio>
+                <button><i class="fa fa-refresh" style="font-size: 25px;"></i></button>
+
+                <button id="prev" class="prev-btn rew"><i class="fa fa-step-backward"
+                        style="font-size: 30px;"></i></button>
+
+                <button id="play-pause" class="play-pause-btn play"><i class="fa fa-play"
+                        style="font-size: 30px;"></i></button>
+                <button id="next" class="next-btn next"><i class="fa fa-step-forward"
+                        style="font-size: 30px; "></i></button>
+
+                <button class="shuf"><i class="fa fa-random" style="font-size: 25px; "></i></button>
+               
+            </div>
+        </div>
+        <div class="box2">
+            <div class="inner_box1">
+
+                <p class="pp"> <b>Discover</b> <br> <i>Artists</i></p>
+                <div class="artists">
+                    <div class="div12 pic1">
+                        <img src="./AR Rahman.jpg" alt="">
+                        <p class="k">AR Rahman</p>
+                    </div>
+                    <div class="div12 pic2"><img src="./arijit.jpg" alt="">
+                        <p class="k">Arijit Singh</p>
+                    </div>
+                    <div class="div12"><img src="./Lata.jpeg" alt="">
+                        <p class="k">Lata Mangeshkar</p>
+                    </div>
+                    <div class="div12"><img src="./Eminem.webp" alt="">
+                        <p class="k">Eminem</p>
+                    </div>
+                    <div class="div12"><img src="./Karan Aujla.jpg" alt="">
+                        <p class="k">Karan Aujla</p>
+                    </div>
+
+                </div>
+                <div class="empty"></div>
+
+                <div class="inner_box ib2">
+                    <p class="pp2">Made <i>Only</i>, <br> for <b>You</b></p>
+                    <div class="circle1">
+                        <div class="dd dd1">
+                            <img src="./punjabi.jpeg" alt="" class="ii">
+                            <p class="k">Dil Vich Punjabi</p>
+                        </div>
+                        <div class="dd dd2"> <img src="./englishdrips.jpg" alt="" class="ii">
+                            <p class="k">English Drips</p>
+                        </div>
+                    </div>
+                    <div class="circle2">
+                        <div class="dd dd3"> <img src="./newrafisahab.jpg" alt="" class="ii">
+                            <p class="k">Old is
+                                Gold</p>
+                        </div>
+                        <div class="dd dd4"> <img src="./top20.jpeg" alt="" class="ii">
+                            <p class="k">This Week's Top 20</p>
+                        </div>
+                    </div>
+                    <div class="circle3">
+                        <div class="dd dd5"> <img src="./jazz.jpg" alt="" class="ii">
+                            <p class="pi2 k">Jazz</p>
+                        </div>
+                        <div class="dd dd6"> <img src="./bolly.jpg" alt="" class="ii">
+                            <p class="pi1 k">Hindi Masala</p>
+                        </div>
+                    </div>
+
+
+
+                    <div class="inner_box">
+
+                        <p class="pp3"> Seek <b>PEAK</b> </p>
+                        <div class="albums">
+                            <div class="b3cover">
+
+
+
+                                <div class="dv dv1">
+                                    <img src="./stree2.jpg" alt="" class="i1">
+                                    <p class="k">Stree 2</p>
+                                </div>
+                                <div class="dv dv2">
+                                    <img src="./brownprint.jpeg" alt="" class="i1">
+                                    <p class="k">The Brownprint</p>
+                                </div>
+                                <div class="dv dv3">
+                                    <img src="./not like us.jpg" alt="" class="i1">
+                                    <p class="k">Not Like Us</p>
+                                </div>
+
+                            </div>
+                            <div class="b3cover">
+                                <div class="dv dv4">
+                                    <img src="./animal2.jpg" alt="" class="i1">
+                                    <p class="k k1">Animal</p>
+                                </div>
+                                <div class="dv dv5">
+                                    <img src="./short.jpeg" alt="" class="i1">
+                                    <p class="k k1">Short n' Sweet</p>
+                                </div>
+                                <div class="dv dv6">
+                                    <img src="./talktuah.jpg" alt="" class="i1">
+                                    <p class="k k1">Talk Tuah with Haliey Welch</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    
+                    <footer class="footer">
+                        <div class="footer-container">
+                            <div class="footer-links">
+                                <h4>Quick Links</h4>
+                                <ul>
+                                    <li><a href="/HomePage/home.html">Home</a></li>
+                                    <li><a href="/LibraryPage/lib.html">Library</a></li>
+                                    <li><a href="/SearchPage/search.html">Search</a></li>
+                                    <li><a href="/SettingsPage/sett.html">Settings</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-social">
+                                <h4>Follow Us</h4>
+                                <div class="social-icons">
+                                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-bottom">
+                            <p>&copy; 2024 SaRuNe. All rights reserved.</p>
+                        </div>
+                    </footer>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+<script>
+    var play = document.getElementById("play-pause");
+    var audio = document.getElementById("song");
+    var count = 0;
+    var a;
+
+    play.addEventListener('click', function () {
+        if (audio.paused) {
+            audio.play();
+            play.innerHTML = '<i class="fas fa-pause"></i>';
+            if (!a) {
+                a = setInterval(function() {
+                    count++;
+                    console.log(count);
+                    document.querySelector("span").innerText = count;
+                }, 1000);
+            }
+        } else {
+            audio.pause();
+            play.innerHTML = '<i class="fas fa-play"></i>';
+            clearInterval(a);
+            a = null;
+        }
+    });
+</script> 

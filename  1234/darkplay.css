@@ -1,0 +1,129 @@
+* {
+    padding: 0;
+    margin: 0;
+   
+}
+body{
+    background: url(./playback1.png);
+    object-fit: cover;
+    background-size: 100%;
+    background-repeat: no-repeat;
+   
+}
+
+.a3div{
+    margin-top: 4%;
+    margin-left: 4%;
+}
+.a1 {
+    text-decoration: none;
+    color: white;
+    margin-left: 2%;
+    font-size: 21px;
+    font-weight: bold;
+    
+}
+.a1:hover{
+    color: beige;
+    font-size: 21.5px;
+}
+.hr{
+    transform: rotate(90deg);
+    margin-left: -44%;
+    width: 120%;
+    
+}
+.playlist{
+    display: flex;
+    margin: auto;
+    font-weight: bold;
+    margin-top: -4%;
+    margin-left: 24%;
+    color: aliceblue;
+    font-size: 65px;
+    gap: 55px;
+}
+
+
+.flex{
+    display: flex;
+    gap: -30px;
+
+}
+.boll{
+    background-color: rgb(237, 234, 241, 0.3);
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    border-radius: 5%;
+    width: 7%;
+    height: 32px;
+    margin-top: 8.5%;
+    margin-left: 5%;
+    text-align: center;
+    justify-items: center;
+    vertical-align: middle;
+    
+}
+h2{
+    font-size: 25px; 
+    color: aliceblue; 
+    font-family:'Times New Roman', Times, serif;
+    margin-left: 2%;
+    margin-top: 2%;
+}
+
+p {
+
+margin-left: 7%;
+margin-top: 1%;
+color: aliceblue;
+font-weight: bold;
+font-size: 18px;
+transition: width 1s, height 1s; 
+
+}
+
+.p1{
+    margin-left: 25%;
+}
+.p2{
+    margin-left: 19%;
+}
+.p3{
+    margin-left: 11%;
+}
+.p4{
+    margin-left: 14%;
+}
+.lib{
+    height: 120px;
+    width: 9%;
+    background: radial-gradient(circle at center, #99191f,#141435);
+    color: aliceblue;
+    margin-top: 5%;
+    margin-left: 8%;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    transition: width 1s, height 1s;
+}
+
+.lib2{
+    margin-top: 6.5%;
+}
+img{
+    height: 120px;
+    width: 100%;
+    transition: width 1s, height 1s;
+}
+.lib:hover{
+    height: 125px;
+    width: 9.5%;
+    cursor: pointer;
+}
+img:hover{
+    height: 125px;
+    width: 100.5%;
+    cursor: pointer;
+}
+
+.pp{
+    margin-left: 14.5%;
+}

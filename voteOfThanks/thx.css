@@ -1,0 +1,62 @@
+/* Resetting default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Styling for the body */
+body {
+    background: url(songback.avif) no-repeat center center;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container to hold both the message and photo box */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    max-width: 1200px;
+    padding: 20px;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.5); /* Adding some transparency for contrast */
+    border-radius: 15px;
+}
+
+/* Styling for the message box */
+.message-box {
+    max-width: 60%;
+}
+
+.message-box h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.message-box p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Styling for the photo box */
+.photo-box {
+    max-width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.photo-box img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}

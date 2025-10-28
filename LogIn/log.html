@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaRune Login Page</title>
+    <link rel="stylesheet" href="./login.css">
+</head>
+
+<body>
+    <center>
+        <h1 class="l1">~ Login ~</h1>
+        <h2 class="h2 l1"> <i>I</i>nto The Music <i>Paradise</i> </h2>
+    </center>
+    <div class="body">
+        <div class="login-container" id="loginForm">
+            <h2>Login</h2>
+            <div class="container1"></div>
+            <form action="" id="form">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="input1" name="username" required placeholder="Enter Username">
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="input2" name="password" required placeholder="Enter Password">
+                </div>
+                <center><button id="submit"><a href="/HomePage/homeLogged.html" style="text-decoration: none; color: white;">Submit</a></button></center>
+                <center>
+                    <div class="p">
+                        <p> New to SaRu<i>n</i>e? <a href="/signup/sig.html">Register</a> </p>
+                    </div>
+                </center>
+            </form>
+        </div>
+      
+    </div>
+</body>
+
+</html>
+
+<script>
+    // Select form element and other DOM elements
+    var form = document.querySelector("form");
+    var container1 = document.querySelector(".container1");
+    var loginForm = document.getElementById("loginForm");
+    
+
+  
+    var array = [];
+
+   
+    form.addEventListener("submit", function(event) {
+        
+        event.preventDefault();
+        
+       
+        var input1 = document.getElementById("input1");
+        var input2 = document.getElementById("input2");
+
+       
+        var obj = {
+            username: input1.value,
+            password: input2.value
+        };
+
+      
+        array.push(obj);
+
+       
+        console.log(array);
+
+     
+        displayUsername.innerText = obj.username;
+        
+       
+        loginForm.style.display = "none";
+        
+
+        
+
+        
+        input1.value = "";
+        input2.value = "";
+    });
+    
+</script>
+

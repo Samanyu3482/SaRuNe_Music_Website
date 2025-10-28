@@ -1,0 +1,44 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>count : <span>0</span></h1>
+    <button id="btn1">Start</button>
+    <button id="btn2">Stop</button>
+    <button id="btn3">Reset</button>
+</body>
+</html>
+<script>
+var count=0;
+var btn1=document.getElementById("btn1")
+var btn2=document.getElementById("btn2")
+var btn3=document.getElementById("btn3")
+var a;
+btn1.addEventListener("click",startTimer);
+btn2.addEventListener("click",stopTimer);
+btn3.addEventListener("click",resetValue)
+function startTimer(){
+    a=setInterval(function(){
+        count++;
+        console.log(count)
+        document.querySelector("span").innerText=count;
+    },1000)
+}
+function stopTimer(){
+    clearInterval(a)
+}
+function resetValue(){
+    document.querySelector("span").innerText=0;
+    count=0
+}
+</script>
